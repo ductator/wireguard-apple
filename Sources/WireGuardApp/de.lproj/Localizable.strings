@@ -17,6 +17,7 @@
 "tunnelsListSelectAllButtonTitle" = "Alle Auswählen";
 "tunnelsListDeleteButtonTitle" = "Entfernen";
 "tunnelsListSelectedTitle (%d)" = "%d ausgewählt";
+"tunnelListCaptionOnDemand" = "Auf Abruf";
 
 // Tunnels list menu
 
@@ -55,6 +56,11 @@
 "tunnelStatusRestarting" = "Starte neu";
 "tunnelStatusWaiting" = "Warten";
 
+"tunnelStatusAddendumOnDemand" = " (Auf Abruf)";
+"tunnelStatusOnDemandDisabled" = "Auf Abruf Deaktiviert";
+"tunnelStatusAddendumOnDemandEnabled" = ", auf Abruf Aktiviert";
+"tunnelStatusAddendumOnDemandDisabled" = ", auf Abruf Deaktiviert";
+
 "macToggleStatusButtonActivate" = "Aktiviere";
 "macToggleStatusButtonActivating" = "Aktiviere…";
 "macToggleStatusButtonDeactivate" = "Deaktiviere";
@@ -62,6 +68,9 @@
 "macToggleStatusButtonReasserting" = "Reaktiviere…";
 "macToggleStatusButtonRestarting" = "Starte neu…";
 "macToggleStatusButtonWaiting" = "Warten…";
+"macToggleStatusButtonEnableOnDemand" = "Aktivere auf Abruf";
+"macToggleStatusButtonDisableOnDemand" = "Deaktiviere auf Abruf";
+"macToggleStatusButtonDisableOnDemandDeactivate" = "Deaktiviere auf Abruf und Deaktivieren";
 
 "tunnelSectionTitleInterface" = "Schnittstelle";
 
@@ -109,6 +118,7 @@
 "tunnelOnDemandSectionTitleAddSSIDs" = "SSIDs hinzufügen";
 "tunnelOnDemandAddMessageAddConnectedSSID (%@)" = "Verbundene hinzufügen: %@";
 "tunnelOnDemandAddMessageAddNewSSID" = "Neue hinzufügen";
+"tunnelOnDemandSSIDTextFieldPlaceholder" = "SSID";
 
 "tunnelOnDemandKey" = "On-Demand";
 "tunnelOnDemandOptionOff" = "Aus";
@@ -295,6 +305,7 @@
 "macMenuNetworksNone" = "Keine Netzwerke.";
 
 "macMenuTitle" = "WireGuard";
+"macTunnelsMenuTitle" = "Tunnel";
 "macMenuManageTunnels" = "Tunnel verwalten";
 "macMenuImportTunnels" = "Tunnel aus Datei importieren…";
 "macMenuAddEmptyTunnel" = "Leeren Tunnel hinzufügen…";
@@ -441,4 +452,3 @@
 // Donation
 
 "donateLink" = "♥ Spende an das WireGuard Projekt";
-"macTunnelsMenuTitle" = "Tunnels";
